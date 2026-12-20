@@ -1,0 +1,11 @@
+# Sistemas de información: la información que mueve a la empresa
+
+> Qué es un sistema de información y para qué sirve: dato, información y conocimiento; los tipos de sistemas (transaccionales, de gestión, de apoyo a la decisión y para la dirección); el mapa de aplicaciones de una empresa; procesos, datos e integración; arquitectura empresarial con TOGAF y Zachman; gobierno de TI con COBIT, ITIL e ISO/IEC 38500; seguridad; cómo se eligen, se implantan y se adoptan los sistemas; la nube, el SaaS y la IA, y el plan de sistemas de una empresa.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/sistemas-de-informacion/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/sistemas-de-informacion/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/sistemas-de-informacion/temario.md)
