@@ -9,3 +9,32 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/sistemas-de-informacion/temario.md)
+
+## Parte 1 · Qué es un sistema de información
+
+- [01. Qué es un SI](https://aaramirez.github.io/sistemas-de-informacion/01-que-es-un-sistema-de-informacion.md)
+- [02. Tipos de sistemas](https://aaramirez.github.io/sistemas-de-informacion/02-tipos-de-sistemas.md)
+- [03. Historia](https://aaramirez.github.io/sistemas-de-informacion/03-historia.md)
+- [04. El valor](https://aaramirez.github.io/sistemas-de-informacion/04-el-valor-de-la-informacion.md)
+
+## Parte 2 · Los sistemas de la empresa
+
+- [05. Mapa de aplicaciones](https://aaramirez.github.io/sistemas-de-informacion/05-mapa-de-aplicaciones.md)
+- [06. Procesos](https://aaramirez.github.io/sistemas-de-informacion/06-procesos-y-sistemas.md)
+- [07. Datos](https://aaramirez.github.io/sistemas-de-informacion/07-datos-de-la-empresa.md)
+- [08. Integración](https://aaramirez.github.io/sistemas-de-informacion/08-integracion.md)
+- [09. Sistemas para decidir](https://aaramirez.github.io/sistemas-de-informacion/09-sistemas-para-decidir.md)
+
+## Parte 3 · Planificar y gobernar los sistemas
+
+- [10. Arquitectura empresarial](https://aaramirez.github.io/sistemas-de-informacion/10-arquitectura-empresarial.md)
+- [11. Gobierno de TI](https://aaramirez.github.io/sistemas-de-informacion/11-gobierno-de-ti.md)
+- [12. Seguridad](https://aaramirez.github.io/sistemas-de-informacion/12-seguridad-y-continuidad.md)
+- [13. Adquirir sistemas](https://aaramirez.github.io/sistemas-de-informacion/13-adquirir-sistemas.md)
+- [14. Implantar y adoptar](https://aaramirez.github.io/sistemas-de-informacion/14-implantar-y-adoptar.md)
+
+## Parte 4 · Los sistemas de hoy
+
+- [15. Nube y SaaS](https://aaramirez.github.io/sistemas-de-informacion/15-nube-y-saas.md)
+- [16. IA en los sistemas](https://aaramirez.github.io/sistemas-de-informacion/16-ia-en-los-sistemas.md)
+- [17. Plan de sistemas](https://aaramirez.github.io/sistemas-de-informacion/17-plan-de-sistemas.md)

@@ -4,7 +4,7 @@ Qué es un sistema de información y para qué sirve: dato, información y conoc
 
 **Ver en línea:** https://aaramirez.github.io/sistemas-de-informacion/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 17 capítulos con laboratorios interactivos, diagramas y prácticas.
 
 | # | Capítulo |
 |---|---|
